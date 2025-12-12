@@ -1,0 +1,1355 @@
+.dm-sans-<uniquifier> {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "DM Sans", sans-serif;
+}
+
+body{
+  background: #fefeff;
+}
+
+/*------------- HEADER SECTION --------------*/
+header{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 100px;
+  background: #fefeff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+
+.logo{
+  width: 195px;
+}
+
+.navbar a{
+  position: relative;
+  font-size: 18px;
+  color: #1a1a1a;
+  font-weight: 700px;
+  text-decoration: none;
+  margin-left: 40px;
+}
+
+.navbar a::after{
+  content: '';
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 100%;
+  height: 2px;
+  background: #1a1a1a;
+  border-radius: 5px;
+  transform-origin: right;
+  transform: scale(0);
+  transition: transform .3s;
+}
+
+.navbar a:hover::after{
+  transform-origin: left;
+  transform: scale(1);
+}
+
+.navbar a.active {
+    color: #1a1a1a;
+    font-weight: bold;
+    border-bottom: 2px solid #1a1a1a;
+    padding-bottom: 3px;
+}
+
+.navbar a.active::after {
+    display: none;
+}
+
+.navbar .learnBtn{
+  width: 145px;
+  height: 45px;
+  background: transparent;
+  border: 1.8px solid #1a1a1a;
+  outline: none;
+  border-radius: 14px;
+  cursor: pointer;
+  color: #1a1a1a;
+  margin-left: 40px;
+  font-size: 16px;
+}
+
+.navbar .learnBtn:hover{
+  background: #1a1a1a;
+  color: #fefeff;
+}
+
+/*------------ Homepage: SECTION 1 ------------*/
+
+.container1{
+  margin-top: 135px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.intro{
+  color: #1a1a1a;
+  font-size: 94px;
+}
+
+.gradientText{
+  font-size: 94px;
+  background-image: linear-gradient(30deg, #511EC8 10%, #889ED6 23%, #889EDC 26%, 
+    #B9F835 30%);
+  -webkit-background-clip: text;
+  color: transparent;
+  width: 80%;
+  margin-top: -4px;
+}
+
+.container1 .getStarted{
+  width: 145px;
+  height: 45px;
+  margin-top: 24px;
+  background: #1a1a1a;
+  border: none;
+  outline: none;
+  border-radius: 14px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #fefeff;
+  font-size: 16px;
+}
+
+.container1 .getStarted:hover{
+  background: #d9d9d9;
+  color: #262626;
+}
+
+/*------------ Homepage: SECTION 2 ------------*/
+
+.container2{
+  width: 100%;
+  background: #1a1a1a;
+  margin-top: 52px;
+}
+
+.featured{
+  margin-left: 115px;
+  margin-right: 115px;
+  padding-top: 32px;
+  padding-bottom: 42px;
+}
+
+.mustRead{
+  font-size: 42px;
+  color: #fefeff;
+  margin-top: 24px;
+  font-weight: 400px;
+}
+
+.mustParag{
+  color: #fefeff;
+  text-align: left;
+  margin-top: 16px;
+}
+
+.topicCards{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.topics{
+  background: #fefeff;
+  padding: 18px;
+  margin-top: 24px;
+  margin-bottom: 24px;
+  margin-right: 10px;
+  margin-left: 10px;
+  width: 500px;
+  border-radius: 14px;
+  height: 435px;
+}
+
+.thumbnail{
+  width: 325px;
+  border-radius: 16px;
+}
+
+.topicTitle{
+  font-size: 20px;
+  margin-top: 12px;
+}
+
+.topicSB{
+  font-size: 16px;
+  margin-top: 12px;
+}
+
+.readMore{
+  width: 325px;
+  height: 45px;
+  margin-top: 12px;
+  background: #1a1a1a;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 18px;
+  color: #fefeff;
+  font-size: 16px;
+}
+
+.readMore:hover {
+  background: #dedede;
+  color: #262626;
+}
+
+/*------------ Homepage: SECTION 3 ------------*/
+
+.container3{
+  width: 100%;
+  margin-top: 32px;
+}
+
+.tipsHead{
+  font-size: 42px;
+  color: #1a1a1a;
+  font-weight: 500px;
+}
+
+.empTip{
+  margin-top: 24px;
+  margin-bottom: 24px;
+}
+
+.empTipHead{
+  font-size: 22px;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+}
+
+.empTipSub{
+  font-size: 18px;
+  color: #1a1a1a;
+}
+
+/*----------------------------------- FOOTER SECTION ------------*/
+.footer {
+  background-color: #1a1a1a;
+  color: #fefeff;
+  padding: 20px 100px;
+}
+.footerContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.footer-sections {
+  display: flex;
+  margin-top: 12px;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.footer-column {
+  flex: 1;
+  min-width: 200px;
+  margin: 10px;
+}
+
+h3 {
+  color: #B9F835;
+  margin-bottom: 12px;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+ul li {
+  margin: 8px 0;
+}
+
+ul li a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.brand h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.subscribe-form {
+  display: flex;
+  margin-top: 10px;
+}
+.subscribe-form input {
+  flex: 1;
+  padding: 10px;
+  border: solid 1.8px #fefeff;
+  outline: none;
+  background: transparent;
+  border-radius: 14px;
+}
+.subscribe-form button {
+  background-color: #fefeff;
+  color: #1a1a1a;
+  border: none;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 12px;
+  margin-left: 5px;
+}
+.copyright {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #bbb;
+}
+
+/*----------------------------- Resources: Section 1 ------------*/
+.container1R{
+  margin-top: 125px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.resourcesH1{
+  font-size: 26px;
+}
+
+.resCont1{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 28px;
+  padding-bottom: 38px;
+  gap: 28px;
+}
+
+.wowIMG{
+  width: 480px;
+}
+
+.descRes{
+  margin-left: 50px;
+}
+h1{
+  font-size: 62px;
+  margin-bottom: 18px;
+}
+
+p{
+  font-size: 18px;
+}
+
+.descRes a{
+  font-size: 14px;
+  color: #511ec8;
+  text-decoration: none;
+}
+
+.descRes a:hover{
+  color: #dccdff;
+}
+
+/*------------- Resources: Section 2 - Topics ------------*/
+
+.container2R{
+  margin-top: 24px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicCRD{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.downloadFile {
+  width: 295px;
+  height: 45px;
+  background: #fefeff;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #1a1a1a;
+}
+
+.downloadFile:hover {
+  background: #dedede;
+  color: #262626;
+}
+
+.topicsContent {
+  background: #1a1a1a;
+  padding: 18px;
+  margin-top: 4px;
+  margin-bottom: 50px;
+  width: 330px;
+  border-radius: 14px;
+  height: 265px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.topicSBT {
+  color: #fefeff;
+  font-size: 16px;
+  flex-grow: 1;
+}
+
+.topicCtitle{
+  color: #fefeff;
+  font-size: 20px;
+}
+
+/*------------- Resources: Section 3 - Notes and Tips ------------*/
+
+.container3R{
+  margin-top: 24px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.tipsNotesMain{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.tipsNotesBtn {
+  width: 295px;
+  height: 45px;
+  background: #8166bf;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fefeff;
+}
+
+.tipsNotesBtn:hover{
+  background: #C6ADFF;
+  color: #262626;
+}
+
+.tipsNotesContent {
+  background: #dccdff;
+  padding: 18px;
+  margin-top: 4px;
+  margin-bottom: 50px;
+  width: 330px;
+  border-radius: 14px;
+  height: 265px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.tipsNotesSub {
+  color: #1a1a1a;
+  font-size: 16px;
+  flex-grow: 1;
+}
+
+.tipsNotesHead{
+  color: #1a1a1a;
+  font-size: 22px;
+}
+
+/*------------- Resources: Section 4 - Lessons ------------*/
+
+.container4R{
+  margin-top: 24px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.lessonsMain{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #fefeff;
+}
+
+.lessonBtn {
+  width: 295px;
+  height: 45px;
+  background: #304b8e;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #fefeff;
+}
+
+.lessonBtn:hover {
+  background: #899AC5;
+  color: #304b8e;
+}
+
+.lessonsContent {
+  background: #c0cff5;
+  padding: 18px;
+  margin-top: 4px;
+  margin-bottom: 50px;
+  width: 330px;
+  border-radius: 14px;
+  height: 265px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.subForr{
+  font-size: 18px;
+  padding-bottom: 12px;
+}
+
+.subForr a{
+  font-size: 14px;
+  color: #511ec8;
+  text-decoration: none;
+}
+
+.subForr a:hover{
+  color: #dccdff;
+}
+
+.lessonsSub{
+  color: #07163c;
+  font-size: 16px;
+  flex-grow: 1;
+}
+
+.lessonsHead{
+  color: #07163c;
+  font-size: 20px;
+}
+
+/*------------- Topics: Section 1 - Topics ------------*/
+
+.topicContainer1{
+  margin-top: 125px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicsMainContainer{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 135px;
+  padding-left: 135px;
+}
+
+.topicBTN {
+  width: 355px;
+  height: 45px;
+  background: #fefeff;
+  border: none;
+  outline: none;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #1a1a1a;
+}
+
+.topicBTN:hover {
+  background: #dedede;
+  color: #1a1a1a;
+}
+
+.topicsMainContainer1 {
+  background: #1a1a1a;
+  padding: 24px;
+  margin-top: 4px;
+  margin-bottom: 50px;
+  width: 400px;
+  border-radius: 14px;
+  height: 475px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.subFor{
+  font-size: 18px;
+  padding-bottom: 12px;
+}
+
+.subFor a{
+  font-size: 14px;
+  color: #511ec8;
+  text-decoration: none;
+}
+
+.subFor a:hover{
+  color: #dccdff;
+}
+
+.topicP{
+  color: #FEFEFF;
+  font-size: 18px;
+  flex-grow: 1;
+}
+
+.topicsH1{
+  color: #FEFEFF;
+  font-size: 28px;
+}
+
+/*----------------------- Topics: Section 2 - Topics2 --------------------*/
+
+.topicContainer2{
+  margin-top: 12px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+
+/*----------------------- Topics: Section 3 - Free Topics --------------------*/
+
+.freeContainer{
+  width: 100%;
+  background: #1a1a1a;
+  margin-top: 52px;
+}
+
+.containerF{
+  margin-left: 115px;
+  margin-right: 115px;
+  padding-top: 32px;
+  padding-bottom: 42px;
+}
+
+.freeCont{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 24px;
+}
+
+.freeDesc{
+  font-size: 18px;
+  color: #511ec8;
+  text-decoration: none;
+}
+
+.moreFree{
+  color: #fefeff;
+}
+
+.moreFreeSub{
+  color: #fefeff;
+}
+
+.moreFreeSub1{
+  margin-top: 8px;
+  color: #dedede;
+  font-size: 14px;
+}
+
+.underline-input1 {
+    margin-top: 12px;
+    border: none;
+    border-bottom: 1.8px solid #fefeff !important;
+    outline: none;
+    font-size: 16px;
+    padding: 5px;
+    width: 100%;
+    background: transparent;
+    color: white;
+}
+
+/*----------------------- Topics: Section 4 - Why --------------------*/
+
+.whyContainer{
+  width: 100%;
+  background: #1a1a1a;
+}
+
+.whyContainer1{
+  margin-left: 115px;
+  margin-right: 115px;
+  padding-top: 12px;
+  padding-bottom: 42px;
+}
+
+.whyHead{
+  font-size: 42px;
+  color: #fefeff;
+}
+
+.whySub{
+  font-size: 18px;
+  color: #fefeff;
+}
+
+/*----------------------- About: Section 1 - Intro --------------------*/
+
+.aboutContainer{
+  margin-top: 125px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.aboutCont{
+  margin-left: 85px;
+  margin-right: 85px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 28px;
+  padding-bottom: 38px;
+  gap: 124px;
+}
+
+.aboutContents {
+  display: flex;
+  flex-direction: column;
+}
+
+.aboutContents h1 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.aboutContents:nth-child(2) {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.gradientText1 {
+  font-size: 62px;
+  background-image: linear-gradient(30deg, 
+    #511EC8 10%, 
+    #889ED6 35%, 
+    #889EDC 55%, 
+    #B9F835 75%);;
+  -webkit-background-clip: text;
+  color: transparent;
+  width: 100%;
+  margin-top: -4px;
+}
+
+.aboutIntroH1{
+  font-size: 26px;
+}
+
+/*----------------------- About: Section 2 - Approach --------------------*/
+
+.approachContainer{
+  margin-left: 115px;
+  margin-right: 115px;
+  margin-bottom: 42px;
+}
+
+.approachCont{
+  margin-left: 85px;
+  margin-right: 85px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-top: 28px;
+  padding-bottom: 38px;
+  gap: 124px;
+}
+
+.approachIntroH1{
+  padding-top: 12px;
+  font-size: 26px;
+}
+
+.approachContents {
+  display: flex;
+  flex-direction: column;
+  width: 35%;
+}
+
+.approachContents h1 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.approachContents:nth-child(2) {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+.approachSec{
+  margin-top: 24px;
+  background-image: url('assets/styledBG.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 50px 0;
+  color: white;
+}
+
+/*----------------------- About: Section 3 - Vision and Mission --------------------*/
+
+.freeContainer1{
+  width: 100%;
+  background: #1a1a1a;
+}
+
+.misvisContainer{
+  margin-left: 115px;
+  margin-right: 115px;
+  margin-bottom: 24px;
+}
+
+.misvisCont{
+  margin-left: 85px;
+  margin-right: 85px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding-bottom: 38px;
+  gap: 95px;
+  color: #fefeff;
+}
+
+.misvisContents1 {
+  display: flex;
+  flex-direction: column;
+  width: 35%;
+}
+
+.misvisContents h1 {
+  margin: 0; /* Remove default margins */
+  line-height: 1.2; /* Adjust if necessary */
+}
+
+.misvisContents:nth-child(2) {
+  align-self: flex-start;
+  margin-top: 4px; /* Adjust this value to fine-tune alignment */
+}
+
+.vismish1{
+  font-size: 22px;
+  text-decoration: underline;
+}
+
+/*------------- About: Section 4 - The Team ------------*/
+
+.container5R{
+  margin-left: 115px;
+  margin-right: 115px;
+  margin-top: 12px;
+  background: #1a1a1a;
+}
+
+.theTeamMain{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+}
+
+.teamCard {
+  background: none;
+  padding: 18px;
+  margin-top: 12px;
+  margin-bottom: 50px;
+  width: 330px;
+  border-radius: 14px;
+  height: 365px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.teamSub{
+  color: #fefeff;
+  font-size: 16px;
+  flex-grow: 1;
+}
+
+.teamH1{
+  color: #FEFEFF;
+  font-size: 20px;
+}
+
+.teamTheH1{
+  font-size: 26px;
+  color: #fefeff;
+  margin-top: -28px;
+}
+
+.avatarTeam{
+  width: 120px;
+  border-radius: 100%;
+  margin-bottom: 18px;
+  border: solid #fefeff;
+}
+
+
+
+
+/*------------- Topics II: Section 1 - Cyber Threats & Attacks------------*/
+
+.topicCTAcontainer{
+  margin-top: 125px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicTitle{
+  font-size: 18px;
+}
+.topicCTA{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #fefeff;
+  gap: 32px;
+}
+
+.topicCTAcont{
+  width: 45%;
+}
+
+.topicCTAcont1{
+  width: 50%;
+  background: #dccdff;
+  border-radius: 16px;
+  padding: 24px;
+  color: #1a1a1a;
+}
+
+.ctaWhy{
+  font-size: 24px;
+  padding-bottom: 12px;
+}
+
+.subFor{
+  font-size: 34px;
+  padding-bottom: 12px;
+}
+
+
+
+
+.topicCTAcontainer1{
+  margin-top: 42px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicCTA1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #ecffcd;
+  gap: 32px;
+  border-radius: 16px;
+}
+
+.topicCTAconts{
+  width: 45%;
+  padding: 48px;
+}
+
+.topicCTAcont2{
+  width: 60%;
+  background: #8dbf66;
+  border-radius: 16px;
+  padding: 24px;
+  color: #fefeff;
+  margin: 34px;
+}
+
+.topicCTAcontainer2{
+  margin-top: 42px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.subFor1{
+  font-size: 26px;
+  padding-bottom: 12px;
+}
+
+.topicCTAcontainer4{
+  margin-top: 24px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicCTA3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #ecffcd;
+  border-radius: 16px;
+}
+
+.topicCTAcont3{
+  width: 100%;
+}
+
+.topicCTAcont3{
+  display: flex;
+  width: 75%;
+  border-radius: 16px;
+  padding: 24px;
+  color: #1a1a1a;
+  align-items: center;
+}
+
+
+.topicCTAcont6{
+  width: 55%;
+  background: #304b8e;
+  border-radius: 16px;
+  padding: 24px;
+  color: #fefeff;
+  margin: 32px;
+}
+
+.topicCTA6{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right:32px;
+  padding-left: 32px;
+  background: #c0cff5;
+  border-radius: 16px;
+  margin: 12px;
+}
+
+.approachIntroH2{
+  margin-top: 42px;
+  margin-bottom: 18px;
+  padding-top: 24px;
+  font-size: 26px;
+}
+
+.approachContents3{
+  margin-bottom: -12px;
+}
+
+/*------------- Topics II: Section 1 - Cyber Threats & Attacks------------*/
+
+.topicCTAcontainer{
+  margin-top: 125px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicTitle{
+  font-size: 18px;
+}
+.topicCTA{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #fefeff;
+  gap: 32px;
+}
+
+.topicCTAcont{
+  width: 45%;
+}
+
+.topicCTAcont_2{
+  width: 50%;
+  border-radius: 16px;
+  padding: 24px;
+  color: #1a1a1a;
+}
+
+.ctaWhy{
+  font-size: 24px;
+  padding-bottom: 12px;
+}
+
+.subFor{
+  font-size: 34px;
+  padding-bottom: 12px;
+}
+
+
+
+
+.topicCTAcontainer1{
+  margin-top: 42px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicCTA1{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #ecffcd;
+  gap: 32px;
+  border-radius: 16px;
+}
+
+.topicCTAconts{
+  width: 45%;
+  padding: 48px;
+}
+
+.topicCTAcont2{
+  width: 50%;
+  background: #8dbf66;
+  border-radius: 16px;
+  padding: 24px;
+  color: #fefeff;
+  margin: 34px;
+}
+
+.topicCTAcontainer2{
+  margin-top: 42px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.subFor1{
+  font-size: 26px;
+  padding-bottom: 12px;
+}
+
+.topicCTAcontainer4{
+  margin-top: 24px;
+  margin-left: 115px;
+  margin-right: 115px;
+}
+
+.topicCTA3{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 12px;
+  padding-left: 12px;
+  background: #ecffcd;
+  border-radius: 16px;
+}
+
+.topicCTAcont3{
+  width: 100%;
+}
+
+.topicCTAcont3{
+  display: flex;
+  width: 75%;
+  border-radius: 16px;
+  padding: 24px;
+  color: #1a1a1a;
+  align-items: center;
+}
+
+
+.topicCTAcont6{
+  width: 55%;
+  background: #304b8e;
+  border-radius: 16px;
+  padding: 24px;
+  color: #fefeff;
+  margin: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.topicCTA6{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right:32px;
+  padding-left: 32px;
+  background: #c0cff5;
+  border-radius: 16px;
+  margin: 12px;
+}
+
+.approachIntroH2{
+  margin-top: 42px;
+  margin-bottom: 18px;
+  padding-top: 24px;
+  font-size: 26px;
+}
+
+.approachContents3{
+  margin-bottom: -12px;
+}
+
+.H1fortopic2{
+  font-size: 24px;
+}
+
+/*------------- Resources Download: Section 1 ------------*/
+
+.getFileDiv{
+  flex-direction: column;
+}
+
+.grid1{
+  background-color: #1a1a1a;
+}
+
+.grid2{
+  background-color: #1a1a1a;
+  height: 800px;
+}
+
+.aboutContents2 {
+  display: flex;
+  flex-direction: column;
+  background-color: #1a1a1a;
+}
+
+.aboutContents2 h1 {
+  margin: 0;
+  line-height: 1.2;
+}
+
+.aboutContents2:nth-child(2) {
+  align-self: flex-start;
+  margin-top: 4px;
+}
+
+
+
+.downloadSection {
+  display: flex;
+  width: 100%;
+  height: 500px;
+  padding: 18px;
+  gap: 24px;
+}
+
+.downloadLeft {
+  flex: 1;
+  background: url('assets/styledBG1.png') no-repeat center center;
+  background-size: cover;
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-end;
+  padding: 40px;
+  color: white;
+  border-radius: 24px;
+}
+
+
+.leftText h2 {
+  font-size: 28px;
+  margin: 0;
+  font-weight: 600;
+}
+
+.leftText p {
+  margin-top: 4px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.downloadRight {
+  flex: 1;
+  background: #1a1a1a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 24px;
+  padding: 24px;
+}
+
+.formContainer {
+  width: 90%;
+  max-width: 400px;
+  color: white;
+}
+
+.formContainer h3 {
+  font-size: 22px;
+  margin-bottom: 5px;
+  line-height: 1.4;
+  font-weight: 600;
+}
+
+.seeWhy {
+  color: #a4ff6a;
+  font-size: 13px;
+  margin-bottom: 20px;
+  text-decoration: none;
+  align-items: center;
+}
+
+form input {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 12px;
+  border-radius: 10px;
+  background: #1e1e1e;
+  border: 1px solid #333;
+  color: white;
+  font-size: 14px;
+}
+
+form .downloadBTN {
+  width: 100%;
+  padding: 14px;
+  background: white;
+  color: black;
+  border: none;
+  border-radius: 12px;
+  font-weight: 600;
+  margin-bottom: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form .downloadBTN:hover {
+  background: #f0f0f0;
+}
+
+.formNote {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.formNote a {
+  color: #a68aff;
+  text-decoration: none;
+}

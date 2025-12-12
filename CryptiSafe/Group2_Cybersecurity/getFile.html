@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  	<meta charset="UTF-8">
+  	<meta name="viewport" content="widthdevice-width, initial-scale=1">
+    <link rel="icon" href="assets/CryptisafeFavIcon (1).png" type="image/png">
+  	<link rel="preconnect" href="https://fonts.googleapis.com">
+  	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  	<link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+	<link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="styles.css">
+  	<title>CryptiSafe - Download File</title>
+</head>
+<body>
+	<header>
+		<img src="assets/CryptisafeLogo.png" class="logo" onclick="location.href='homepage.html';">
+		<nav class="navbar">
+			<a href="homepage.html">Home</a>
+			<a href="topics.html">Topics</a>
+			<a href="resources.html">Resources</a>
+			<a href="about.html">About</a>
+			<button class="learnBtn" onclick="location.href='landung.html';">
+    		Learn More <i class="ri-arrow-right-up-line"></i>
+			</button>
+		</nav>
+	</header>
+
+<div class="aboutContainer">
+<section class="downloadSection">
+  <div class="downloadLeft">
+    <div class="leftText">
+      <h2>Download File</h2>
+      <p>Before we proceed</p>
+    </div>
+  </div>
+  <div class="downloadRight">
+    <div class="formContainer">
+      <h3 style="text-align: center; color: #fefefe; margin-bottom: 20px;">This File is exclusive<br>for CSPC Students only.</h3>
+
+        <form action="getFile.php" method="POST">
+          <input type="email" name="email" placeholder="CSPC Mail" required>
+          <input type="text" name="full_name" placeholder="Full Name" required>
+          <input type="text" name="course" placeholder="Course" required>
+          <button type="submit" class="downloadBTN">Download Now</button>
+        </form>
+
+    </div>
+  </div>
+</section>
+
+</div>
+
+
+	<footer class="footer">
+    <div class="footerContainer">
+        <div class="footer-sections">
+            <div class="footer-column">
+                <h3>Navigations</h3>
+                <ul>
+                    <li><a href="homepage.html">Home</a></li>
+                    <li><a href="topics.html">Topics</a></li>
+                    <li><a href="resources.html">Resources</a></li>
+                    <li><a href="#">About</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#">Learn More</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms and Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h3>Socials</h3>
+                <ul>
+                    <li><a href="#"><i class="ri-facebook-circle-line"></i> Facebook</a></li>
+                    <li><a href="#"><i class="ri-instagram-line"></i> Instagram</a></li>
+                </ul>
+            </div>
+            <div class="footer-column brand">
+                <img src="assets/Logotyoe.png" class="logo">
+                <p>Learn. Prevent. Protect</p>
+                <form class="subscribe-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit">SUBMIT</button>
+                </form>
+                <p class="copyright">&copy; 2025 by CryptiSafe. All rights reserved.</p>
+            </div>
+        </div>
+    </div>
+	</footer>
+
+</body>
